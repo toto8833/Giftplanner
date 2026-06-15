@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D0D0D">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Header -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/gradient_header"
+            android:padding="20dp"
+            android:paddingTop="40dp">
+            <TextView
+                android:id="@+id/tvAddTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Add New Gift"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp"
+                android:textStyle="bold"/>
+        </RelativeLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Gift Name -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Gift item name *"
+                android:textColor="#888888"
+                android:textSize="13sp" android:layout_marginBottom="4dp"/>
+            <EditText android:id="@+id/etGiftName"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:hint="e.g. Wireless Earbuds"
+                android:textColorHint="#555555"
+                android:textColor="#FFFFFF"
+                android:inputType="textCapWords"
+                android:imeOptions="actionNext"
+                android:background="@drawable/input_dark"
+                android:padding="14dp"
+                android:layout_marginBottom="14dp"/>
+
+            <!-- Notes -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Notes (optional)"
+                android:textColor="#888888"
+                android:textSize="13sp" android:layout_marginBottom="4dp"/>
+            <EditText android:id="@+id/etNotes"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:hint="Any notes about this gift..."
+                android:textColorHint="#555555"
+                android:textColor="#FFFFFF"
+                android:inputType="textMultiLine"
+                android:minLines="2"
+                android:gravity="top"
+                android:imeOptions="actionNext"
+                android:background="@drawable/input_dark"
+                android:padding="14dp"
+                android:layout_marginBottom="14dp"/>
+
+            <!-- For Person Spinner -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="For person *"
+                android:textColor="#888888"
+                android:textSize="13sp" android:layout_marginBottom="4dp"/>
+            <Spinner android:id="@+id/spinnerPerson"
+                android:layout_width="match_parent" android:layout_height="52dp"
+                android:background="@drawable/input_dark"
+                android:layout_marginBottom="14dp"
+                android:paddingHorizontal="8dp"/>
+
+            <!-- Occasion Spinner -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Occasion *"
+                android:textColor="#888888"
+                android:textSize="13sp" android:layout_marginBottom="4dp"/>
+            <Spinner android:id="@+id/spinnerOccasion"
+                android:layout_width="match_parent" android:layout_height="52dp"
+                android:background="@drawable/input_dark"
+                android:layout_marginBottom="14dp"
+                android:paddingHorizontal="8dp"/>
+
+            <!-- Category -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Category *"
+                android:textColor="#888888"
+                android:textSize="13sp" android:layout_marginBottom="4dp"/>
+
+            <!-- Images row above RadioButtons -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:background="@drawable/card_dark"
+                android:paddingTop="12dp"
+                android:paddingHorizontal="8dp">
+                <ImageView android:layout_width="0dp" android:layout_weight="1"
+                    android:layout_height="40dp"
+                    android:src="@drawable/ic_toy"
+                    android:scaleType="fitCenter"/>
+                <ImageView android:layout_width="0dp" android:layout_weight="1"
+                    android:layout_height="40dp"
+                    android:src="@drawable/ic_clothing"
+                    android:scaleType="fitCenter"/>
+                <ImageView android:layout_width="0dp" android:layout_weight="1"
+                    android:layout_height="40dp"
+                    android:src="@drawable/ic_electronics"
+                    android:scaleType="fitCenter"/>
+                <ImageView android:layout_width="0dp" android:layout_weight="1"
+                    android:layout_height="40dp"
+                    android:src="@drawable/ic_other"
+                    android:scaleType="fitCenter"/>
+            </LinearLayout>
+
+            <!-- RadioGroup — direct children only so mutual exclusion works -->
+            <RadioGroup
+                android:id="@+id/rgCategory"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:background="@drawable/card_dark"
+                android:paddingBottom="12dp"
+                android:paddingHorizontal="4dp"
+                android:layout_marginBottom="14dp">
+
+                <RadioButton
+                    android:id="@+id/rbToy"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="Toy"
+                    android:gravity="center"
+                    android:textColor="#FFFFFF"
+                    android:textSize="11sp"
+                    android:buttonTint="#AD1457"/>
+
+                <RadioButton
+                    android:id="@+id/rbClothing"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="Clothing"
+                    android:gravity="center"
+                    android:textColor="#FFFFFF"
+                    android:textSize="11sp"
+                    android:buttonTint="#AD1457"/>
+
+                <RadioButton
+                    android:id="@+id/rbElectronics"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="Electronics"
+                    android:gravity="center"
+                    android:textColor="#FFFFFF"
+                    android:textSize="10sp"
+                    android:buttonTint="#AD1457"
+                    android:checked="true"/>
+
+                <RadioButton
+                    android:id="@+id/rbOther"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="Other"
+                    android:gravity="center"
+                    android:textColor="#FFFFFF"
+                    android:textSize="11sp"
+                    android:buttonTint="#AD1457"/>
+
+            </RadioGroup>
+
+            <!-- Budget -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Estimated budget (Rs.)"
+                android:textColor="#888888"
+                android:textSize="13sp" android:layout_marginBottom="4dp"/>
+            <EditText android:id="@+id/etBudget"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:hint="e.g. 1500"
+                android:textColorHint="#555555"
+                android:textColor="#FFFFFF"
+                android:inputType="numberDecimal"
+                android:imeOptions="actionNext"
+                android:background="@drawable/input_dark"
+                android:padding="14dp"
+                android:layout_marginBottom="14dp"/>
+
+            <!-- Store Hint -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Where to buy"
+                android:textColor="#888888"
+                android:textSize="13sp" android:layout_marginBottom="4dp"/>
+            <EditText android:id="@+id/etStore"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:hint="e.g. Amazon, Nykaa, Local market"
+                android:textColorHint="#555555"
+                android:textColor="#FFFFFF"
+                android:inputType="textCapSentences"
+                android:imeOptions="actionDone"
+                android:background="@drawable/input_dark"
+                android:padding="14dp"
+                android:layout_marginBottom="14dp"/>
+
+            <!-- Date Picker -->
+            <Button android:id="@+id/btnPickDate"
+                android:layout_width="match_parent" android:layout_height="52dp"
+                android:text="Pick Event Date"
+                android:background="@drawable/gradient_button"
+                android:backgroundTint="@null"
+                android:textColor="#FFFFFF"
+                android:layout_marginBottom="6dp"/>
+            <TextView android:id="@+id/tvDate"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="No date selected"
+                android:textColor="#888888"
+                android:layout_marginBottom="14dp"/>
+
+            <!-- Time Picker -->
+            <Button android:id="@+id/btnPickTime"
+                android:layout_width="match_parent" android:layout_height="52dp"
+                android:text="Pick Reminder Time"
+                android:background="@drawable/gradient_button"
+                android:backgroundTint="@null"
+                android:textColor="#FFFFFF"
+                android:layout_marginBottom="6dp"/>
+            <TextView android:id="@+id/tvTime"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="No reminder time selected"
+                android:textColor="#888888"
+                android:layout_marginBottom="14dp"/>
+
+            <!-- Image picker -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Gift photo (optional)"
+                android:textColor="#888888"
+                android:textSize="13sp" android:layout_marginBottom="4dp"/>
+            <RelativeLayout android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/card_dark"
+                android:padding="12dp"
+                android:layout_marginBottom="14dp">
+                <ImageView android:id="@+id/ivGiftPhoto"
+                    android:layout_width="80dp" android:layout_height="80dp"
+                    android:src="@drawable/ic_gift_logo"
+                    android:scaleType="centerCrop"
+                    android:background="#2A1020"
+                    android:padding="8dp"/>
+                <Button android:id="@+id/btnPickImage"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Choose Photo"
+                    android:background="@drawable/gradient_button"
+                    android:backgroundTint="@null"
+                    android:textColor="#FFFFFF"
+                    android:layout_toEndOf="@id/ivGiftPhoto"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="12dp"/>
+            </RelativeLayout>
+
+            <!-- CheckBoxes -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/card_dark"
+                android:padding="12dp"
+                android:layout_marginBottom="14dp">
+                <CheckBox android:id="@+id/cbPurchased"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Already purchased"
+                    android:textColor="#FFFFFF"
+                    android:buttonTint="#AD1457"/>
+                <CheckBox android:id="@+id/cbWishlist"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Add to my wishlist"
+                    android:textColor="#FFFFFF"
+                    android:buttonTint="#6A1B9A"/>
+                <CheckBox android:id="@+id/cbReminder"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Set notification reminder"
+                    android:textColor="#FFFFFF"
+                    android:buttonTint="#4CAF50"/>
+            </LinearLayout>
+
+            <!-- Save Button -->
+            <Button android:id="@+id/btnSave"
+                android:layout_width="match_parent" android:layout_height="56dp"
+                android:text="Save Gift"
+                android:background="@drawable/gradient_button"
+                android:backgroundTint="@null"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginTop="4dp"
+                android:layout_marginBottom="24dp"/>
+
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

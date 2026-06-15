@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#AD1457</color>
+    <color name="colorPrimaryDark">#880E4F</color>
+    <color name="colorAccent">#6A1B9A</color>
+    <color name="colorPrimaryLight">#FCE4EC</color>
+    <color name="colorAccentLight">#EDE7F6</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorBackground">#FDF2F8</color>
+    <color name="colorTextPrimary">#1A1A2E</color>
+    <color name="colorTextSecondary">#78757E</color>
+    <color name="colorGreen">#2E7D32</color>
+    <color name="colorGreenLight">#E8F5E9</color>
+    <color name="colorWhite">#FFFFFF</color>
+    <color name="colorDivider">#F5E6EE</color>
+    <color name="colorCard">#FFFFFF</color>
+    <color name="colorProgressBg">#F5E6EE</color>
+    <color name="colorGradientStart">#AD1457</color>
+    <color name="colorGradientEnd">#6A1B9A</color>
+</resources>
